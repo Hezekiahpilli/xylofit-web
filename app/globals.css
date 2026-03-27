@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@layer components {
+  .container-page {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn-primary {
+    @apply bg-black text-white px-8 py-3 text-sm font-semibold tracking-wider uppercase
+      hover:bg-zinc-800 transition-colors duration-200 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply border border-black text-black px-8 py-3 text-sm font-semibold tracking-wider uppercase
+      hover:bg-black hover:text-white transition-colors duration-200;
+  }
+
+  .btn-ghost {
+    @apply text-zinc-600 hover:text-black text-sm font-medium transition-colors;
+  }
+
+  .input-field {
+    @apply w-full border border-zinc-300 px-4 py-3 text-sm focus:border-black focus:outline-none
+      focus:ring-1 focus:ring-black transition-colors placeholder:text-zinc-400;
+  }
+
+  .badge-sale {
+    @apply bg-red-600 text-white text-xs font-bold px-2 py-0.5 uppercase tracking-wider;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d4d4d8;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1aa;
+}
